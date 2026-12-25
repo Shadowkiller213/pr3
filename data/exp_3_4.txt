@@ -1,0 +1,64 @@
+=== 3.4 TF Chain ===
+--- tf2_echo lesson_base lesson_sensor ---
+[INFO] [1797867964.151610206] [tf2_echo]: Waiting for transform lesson_base ->  lesson_sensor: Invalid frame ID "lesson_base" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1797867965.964440189] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+--- tf2_echo lesson_world lesson_sensor ---
+[INFO] [1797867966.150689034] [tf2_echo]: Waiting for transform lesson_world ->  lesson_sensor: Invalid frame ID "lesson_world" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1797867967.231399910] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+--- frame_listener (normal) ---
+[INFO] [1797867967.761591051] [frame_listener]: frame_listener started: lesson_world -> lesson_sensor
+[INFO] [1797867968.253019238] [frame_listener]: lesson_world->lesson_sensor: x=-0.223 y=0.267 z=0.100
+[INFO] [1797867968.754579275] [frame_listener]: lesson_world->lesson_sensor: x=-0.268 y=0.176 z=0.100
+--- view_frames ---
+Traceback (most recent call last):
+  File "/home/sssdan/ros2_ws_p3/install/ros2_book_tools/lib/ros2_book_tools/frame_listener", line 33, in <module>
+    sys.exit(load_entry_point('ros2-book-tools', 'console_scripts', 'frame_listener')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sssdan/ros2_ws_p3/build/ros2_book_tools/ros2_book_tools/frame_listener.py", line 29, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+[INFO] [1797867969.829422580] [view_frames]: Listening to tf data for 5.0 seconds...
+[INFO] [1797867974.909242431] [view_frames]: Generating graph...
+[INFO] [1797867974.915422479] [view_frames]: Result:tf2_msgs.srv.FrameGraph_Response(frame_yaml="lesson_base: \n  parent: 'lesson_world'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797867974.907144\n  oldest_transform: 1797867969.906998\n  buffer_length: 5.000\n")
+[INFO] [1797867974.923595444] [view_frames]: Exporting graph in frames_2026-12-21_18.46.14.pdf file...
+--- frame_listener (broken static TF) ---
+[INFO] [1797867977.821059012] [frame_listener]: frame_listener started: lesson_world -> lesson_sensor
+[WARN] [1797867978.312697942] [frame_listener]: waiting for TF: "lesson_world" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797867978.816174501] [frame_listener]: waiting for TF: "lesson_world" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797867979.313951318] [frame_listener]: waiting for TF: "lesson_world" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797867979.814009654] [frame_listener]: waiting for TF: "lesson_world" passed to lookupTransform argument target_frame does not exist. 
+Traceback (most recent call last):
+  File "/home/sssdan/ros2_ws_p3/install/ros2_book_tools/lib/ros2_book_tools/frame_listener", line 33, in <module>
+    sys.exit(load_entry_point('ros2-book-tools', 'console_scripts', 'frame_listener')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sssdan/ros2_ws_p3/build/ros2_book_tools/ros2_book_tools/frame_listener.py", line 29, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- tf2_echo lesson_base lesson_sensor (yaw=pi/2) ---
+[INFO] [1797867983.490808969] [tf2_echo]: Waiting for transform lesson_base ->  lesson_sensor: Invalid frame ID "lesson_base" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1797867985.477569430] [tf2_echo]: Waiting for transform lesson_base ->  lesson_sensor: Invalid frame ID "lesson_base" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1797867986.319574681] [rclcpp]: signal_handler(SIGINT/SIGTERM)

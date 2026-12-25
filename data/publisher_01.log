@@ -1,0 +1,39 @@
+[INFO] [1797867938.996605613] [qos_publisher]: qos_publisher started with reliability=reliable
+[INFO] [1797867939.489145527] [qos_publisher]: published: sample=0
+[INFO] [1797867939.988323998] [qos_publisher]: published: sample=1
+[INFO] [1797867940.488056297] [qos_publisher]: published: sample=2
+[INFO] [1797867940.988141470] [qos_publisher]: published: sample=3
+[INFO] [1797867941.488013282] [qos_publisher]: published: sample=4
+[INFO] [1797867941.987939837] [qos_publisher]: published: sample=5
+[INFO] [1797867942.487945732] [qos_publisher]: published: sample=6
+[INFO] [1797867942.988081048] [qos_publisher]: published: sample=7
+[INFO] [1797867943.488507574] [qos_publisher]: published: sample=8
+[INFO] [1797867943.988586307] [qos_publisher]: published: sample=9
+[INFO] [1797867944.488304109] [qos_publisher]: published: sample=10
+[INFO] [1797867944.988740659] [qos_publisher]: published: sample=11
+[INFO] [1797867945.488108964] [qos_publisher]: published: sample=12
+[INFO] [1797867945.988314738] [qos_publisher]: published: sample=13
+[INFO] [1797867946.488354631] [qos_publisher]: published: sample=14
+[INFO] [1797867946.987950622] [qos_publisher]: published: sample=15
+[INFO] [1797867947.488011193] [qos_publisher]: published: sample=16
+[INFO] [1797867947.988059995] [qos_publisher]: published: sample=17
+Traceback (most recent call last):
+  File "/home/sssdan/ros2_ws_p3/install/ros2_book_tools/lib/ros2_book_tools/qos_publisher", line 33, in <module>
+    sys.exit(load_entry_point('ros2-book-tools', 'console_scripts', 'qos_publisher')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sssdan/ros2_ws_p3/build/ros2_book_tools/ros2_book_tools/qos_publisher.py", line 30, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+[ERROR] [1797867948.660153746] [rclpy.signals]: rcl_trigger_guard_condition() failed: guard condition implementation is invalid, at ./src/rcl/guard_condition.c:172

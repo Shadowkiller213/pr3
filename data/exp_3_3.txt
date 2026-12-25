@@ -1,0 +1,66 @@
+=== 3.3 Bag Record, Info, Play, Tests ===
+--- ros2 bag info ---
+
+Files:             qos_01_0.mcap
+Bag size:          5.7 KiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          5.500243024s
+Start:             Dec 21 2026 18:45:40.487772579 (1797867940.487772579)
+End:               Dec 21 2026 18:45:45.988015603 (1797867945.988015603)
+Messages:          12
+Topic information: Topic: /lesson/qos_demo | Type: std_msgs/msg/String | Count: 12 | Serialization Format: cdr
+Service:           0
+Service information: 
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1797867951.309947529] [rosbag2_player]: Set rate to 1
+[INFO] [1797867951.317693681] [rosbag2_player]: Adding keyboard callbacks.
+[INFO] [1797867951.318919345] [rosbag2_player]: Press SPACE for Pause/Resume
+[INFO] [1797867951.320546610] [rosbag2_player]: Press CURSOR_RIGHT for Play Next Message
+[INFO] [1797867951.321825961] [rosbag2_player]: Press CURSOR_UP for Increase Rate 10%
+[INFO] [1797867951.323173995] [rosbag2_player]: Press CURSOR_DOWN for Decrease Rate 10%
+[INFO] [1797867951.325723531] [rosbag2_player]: Playback until timestamp: -1
+--- subscriber received from bag play ---
+[INFO] [1797867950.429720336] [qos_subscriber]: qos_subscriber started with reliability=reliable
+[INFO] [1797867951.432473473] [qos_subscriber]: received: sample=2
+[INFO] [1797867951.942073519] [qos_subscriber]: received: sample=3
+[INFO] [1797867952.437251461] [qos_subscriber]: received: sample=4
+[INFO] [1797867952.971928991] [qos_subscriber]: received: sample=5
+[INFO] [1797867953.433840986] [qos_subscriber]: received: sample=6
+[INFO] [1797867953.973205836] [qos_subscriber]: received: sample=7
+[INFO] [1797867954.442197049] [qos_subscriber]: received: sample=8
+[INFO] [1797867954.932439707] [qos_subscriber]: received: sample=9
+[INFO] [1797867955.432937394] [qos_subscriber]: received: sample=10
+[INFO] [1797867955.933101504] [qos_subscriber]: received: sample=11
+[INFO] [1797867956.430938291] [qos_subscriber]: received: sample=12
+[INFO] [1797867956.933177607] [qos_subscriber]: received: sample=13
+--- pytest ---
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/sssdan/ros2_ws_p3/src/ros2_book_tools
+plugins: ament-lint-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, launch-testing-3.4.13, launch-testing-ros-0.26.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, colcon-core-0.21.3, cov-4.1.0
+collecting ... collected 3 items
+
+src/ros2_book_tools/test/test_math_tools.py::test_summarize_intervals_reference PASSED [ 33%]
+src/ros2_book_tools/test/test_practical_math.py::test_summarize_intervals_practical PASSED [ 66%]
+src/ros2_book_tools/test/test_practical_math.py::test_summarize_intervals_duplicate_raises PASSED [100%]
+
+============================== 3 passed in 0.03s ===============================
+--- colcon test ---
+Starting >>> ros2_book_tools
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/sssdan/ros2_ws_p3/build/ros2_book_tools/.pytest_cache
+rootdir: /home/sssdan/ros2_ws_p3/src/ros2_book_tools
+plugins: ament-lint-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, launch-testing-3.4.13, launch-testing-ros-0.26.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, colcon-core-0.21.3, cov-4.1.0
+collected 3 items
+
+test/test_math_tools.py .                                                [ 33%]
+test/test_practical_math.py ..                                           [100%]
+
+- generated xml file: /home/sssdan/ros2_ws_p3/build/ros2_book_tools/pytest.xml -
+============================== 3 passed in 0.01s ===============================
+Finished <<< ros2_book_tools [0.87s]
+
+Summary: 1 package finished [1.03s]
+Summary: 3 tests, 0 errors, 0 failures, 0 skipped

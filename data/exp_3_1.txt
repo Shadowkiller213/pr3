@@ -1,0 +1,226 @@
+=== 3.1 QoS Matrix (clean isolated runs) ===
+--- pub=best_effort sub=reliable sub_dom=42 pub_args='' sub_args='' ---
+Type: std_msgs/msg/String
+
+Publisher count: 1
+
+Node name: qos_publisher
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: PUBLISHER
+GID: 01.0f.07.42.01.11.ca.e8.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: qos_subscriber
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.07.42.02.11.85.28.00.00.00.00.00.00.13.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+[pub count]: 8
+[sub count]: 0
+0
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- pub=best_effort sub=best_effort sub_dom=42 pub_args='' sub_args='' ---
+Type: std_msgs/msg/String
+
+Publisher count: 1
+
+Node name: qos_publisher
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: PUBLISHER
+GID: 01.0f.07.42.51.11.f3.9d.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: qos_subscriber
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.07.42.50.11.69.26.00.00.00.00.00.00.13.04
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+[pub count]: 8
+[sub count]: 8
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- pub=reliable sub=reliable sub_dom=42 pub_args='' sub_args='' ---
+Type: std_msgs/msg/String
+
+Publisher count: 1
+
+Node name: qos_publisher
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: PUBLISHER
+GID: 01.0f.07.42.86.11.0e.a9.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: qos_subscriber
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.07.42.87.11.ec.ba.00.00.00.00.00.00.13.04
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+[pub count]: 7
+[sub count]: 7
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- pub=reliable sub=best_effort sub_dom=42 pub_args='' sub_args='' ---
+Type: std_msgs/msg/String
+
+Publisher count: 1
+
+Node name: qos_publisher
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: PUBLISHER
+GID: 01.0f.07.42.bd.11.12.5a.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 1
+
+Node name: qos_subscriber
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: SUBSCRIPTION
+GID: 01.0f.07.42.bc.11.f3.e8.00.00.00.00.00.00.13.04
+QoS profile:
+  Reliability: BEST_EFFORT
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+[pub count]: 8
+[sub count]: 8
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- pub=reliable sub=reliable sub_dom=43 pub_args='' sub_args='' ---
+Type: std_msgs/msg/String
+
+Publisher count: 1
+
+Node name: qos_publisher
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: PUBLISHER
+GID: 01.0f.07.42.f2.11.29.f1.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+
+[pub count]: 8
+[sub count]: 0
+0
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- pub=reliable sub=reliable sub_dom=42 pub_args='' sub_args='-r lesson/qos_demo:=lesson/qos_other' ---
+Type: std_msgs/msg/String
+
+Publisher count: 1
+
+Node name: qos_publisher
+Node namespace: /
+Topic type: std_msgs/msg/String
+Topic type hash: RIHS01_df668c740482bbd48fb39d76a70dfd4bd59db1288021743503259e948f6b1a18
+Endpoint type: PUBLISHER
+GID: 01.0f.07.42.28.12.c1.53.00.00.00.00.00.00.13.03
+QoS profile:
+  Reliability: RELIABLE
+  History (Depth): UNKNOWN
+  Durability: VOLATILE
+  Lifespan: Infinite
+  Deadline: Infinite
+  Liveliness: AUTOMATIC
+  Liveliness lease duration: Infinite
+
+Subscription count: 0
+
+[pub count]: 8
+[sub count]: 0
+0
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+--- pub=reliable sub=reliable sub_dom=42 pub_args='-r lesson/qos_demo:=lesson/qos_other' sub_args='-r lesson/qos_demo:=lesson/qos_other' ---
+Unknown topic '/lesson/qos_demo'
+[pub count]: 7
+[sub count]: 7
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

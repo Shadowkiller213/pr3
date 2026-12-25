@@ -1,0 +1,88 @@
+=== 3.2 Timing Demo ===
+--- block_seconds:=0.0 ---
+[INFO] [1797867622.784169015] [timing_demo]: timing_demo started with block_seconds=0.00
+[INFO] [1797867623.776390088] [timing_demo]: mean_period_s=0.1999 max_period_s=0.2000 rate_hz=5.00 ros_s=1797867623.776
+[INFO] [1797867624.776320918] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2001 rate_hz=5.00 ros_s=1797867624.776
+[INFO] [1797867625.776294349] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2002 rate_hz=5.00 ros_s=1797867625.776
+[INFO] [1797867626.776411756] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2012 rate_hz=5.00 ros_s=1797867626.776
+[INFO] [1797867627.776193832] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2001 rate_hz=5.00 ros_s=1797867627.776
+[INFO] [1797867628.776215206] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2001 rate_hz=5.00 ros_s=1797867628.776
+[INFO] [1797867629.776197623] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2002 rate_hz=5.00 ros_s=1797867629.776
+--- block_seconds:=0.5 ---
+Traceback (most recent call last):
+  File "/home/sssdan/ros2_ws_p3/install/ros2_book_tools/lib/ros2_book_tools/timing_demo", line 33, in <module>
+    sys.exit(load_entry_point('ros2-book-tools', 'console_scripts', 'timing_demo')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sssdan/ros2_ws_p3/build/ros2_book_tools/ros2_book_tools/timing_demo.py", line 43, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+[INFO] [1797867630.711969338] [timing_demo]: timing_demo started with block_seconds=0.50
+[INFO] [1797867631.705436576] [timing_demo]: mean_period_s=0.1999 max_period_s=0.2001 rate_hz=5.00 ros_s=1797867631.705
+[INFO] [1797867632.705305714] [timing_demo]: mean_period_s=0.2500 max_period_s=0.5018 rate_hz=4.00 ros_s=1797867632.705
+[INFO] [1797867633.705364416] [timing_demo]: mean_period_s=0.2500 max_period_s=0.5023 rate_hz=4.00 ros_s=1797867633.705
+[INFO] [1797867634.705354342] [timing_demo]: mean_period_s=0.2500 max_period_s=0.5023 rate_hz=4.00 ros_s=1797867634.705
+[INFO] [1797867635.705647166] [timing_demo]: mean_period_s=0.2500 max_period_s=0.5028 rate_hz=4.00 ros_s=1797867635.705
+[INFO] [1797867636.705594219] [timing_demo]: mean_period_s=0.2500 max_period_s=0.5022 rate_hz=4.00 ros_s=1797867636.705
+[INFO] [1797867637.706370144] [timing_demo]: mean_period_s=0.2500 max_period_s=0.5023 rate_hz=4.00 ros_s=1797867637.705
+--- block_seconds:=1.0 ---
+Traceback (most recent call last):
+  File "/home/sssdan/ros2_ws_p3/install/ros2_book_tools/lib/ros2_book_tools/timing_demo", line 33, in <module>
+    sys.exit(load_entry_point('ros2-book-tools', 'console_scripts', 'timing_demo')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sssdan/ros2_ws_p3/build/ros2_book_tools/ros2_book_tools/timing_demo.py", line 43, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+[INFO] [1797867638.844810791] [timing_demo]: timing_demo started with block_seconds=1.00
+[INFO] [1797867639.836086319] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2002 rate_hz=5.00 ros_s=1797867639.836
+[INFO] [1797867640.838261556] [timing_demo]: mean_period_s=1.0022 max_period_s=1.0022 rate_hz=1.00 ros_s=1797867640.838
+[INFO] [1797867641.842827799] [timing_demo]: mean_period_s=1.0046 max_period_s=1.0046 rate_hz=1.00 ros_s=1797867641.843
+[INFO] [1797867642.836038214] [timing_demo]: mean_period_s=0.3224 max_period_s=1.0041 rate_hz=3.10 ros_s=1797867642.836
+[INFO] [1797867643.838402725] [timing_demo]: mean_period_s=1.0023 max_period_s=1.0023 rate_hz=1.00 ros_s=1797867643.838
+[INFO] [1797867644.840989294] [timing_demo]: mean_period_s=1.0025 max_period_s=1.0025 rate_hz=1.00 ros_s=1797867644.841
+--- /clock info ---
+Unknown topic '/clock'
+--- use_sim_time:=true (no /clock) ---
+[INFO] [1797867646.516052808] [timing_demo]: timing_demo started with block_seconds=0.00
+Traceback (most recent call last):
+  File "/home/sssdan/ros2_ws_p3/install/ros2_book_tools/lib/ros2_book_tools/timing_demo", line 33, in <module>
+    sys.exit(load_entry_point('ros2-book-tools', 'console_scripts', 'timing_demo')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sssdan/ros2_ws_p3/build/ros2_book_tools/ros2_book_tools/timing_demo.py", line 43, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

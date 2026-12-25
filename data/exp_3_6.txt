@@ -1,0 +1,202 @@
+=== 3.6 Gazebo Harmonic + ros_gz_bridge ===
+--- Phase: x15 ---
+[/clock]
+clock:
+  sec: 5
+  nanosec: 830000000
+---
+[/scan probe]
+frame_id=lidar_link n=360 angle_min=-3.1416 angle_inc=0.01750 range_min=0.12 range_max=10.00
+front_index=180 front_angle=0.00875 front_range=0.3729
+[/odom]
+header:
+  stamp:
+    sec: 7
+    nanosec: 700000000
+  frame_id: odom
+child_frame_id: base_link
+pose:
+  pose:
+    position:
+      x: -2.2044348635891377e-05
+      y: -5.750830996593107e-17
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 2.5971097966431475e-12
+      w: 1.0
+  covariance:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+twist:
+  twist:
+    linear:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    angular:
+      x: 0.0
+      y: 0.0
+      z: 0.0
+  covariance:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+---
+[/joint_states]
+header:
+  stamp:
+    sec: 8
+    nanosec: 877000000
+  frame_id: ''
+name:
+- left_wheel_joint
+- right_wheel_joint
+position:
+- -0.00044088698570337524
+- -0.0004408869597322772
+velocity:
+- 5.864380882515086e-18
+- 1.0353116874301421e-17
+effort:
+- 0.0
+- 0.0
+---
+[use_sim_time param]
+Boolean value is: True
+[gz topic -l]
+/clock
+/cmd_vel
+/gazebo/resource_paths
+/joint_states
+/odom
+/scan
+/scan/points
+/sensors/marker
+/stats
+/tf
+/world/lesson/clock
+/world/lesson/dynamic_pose/info
+/world/lesson/pose/info
+/world/lesson/scene/deletion
+/world/lesson/scene/info
+/world/lesson/state
+/world/lesson/stats
+/model/ros2_book_robot/enable
+/world/lesson/light_config
+/world/lesson/material_color
+[tf2_echo odom lidar_link]
+[INFO] [1797868025.837132761] [tf2_echo]: Waiting for transform odom ->  lidar_link: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+At time 13.460000000
+- Translation: [0.080, 0.000, 0.110]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000 -0.000  0.000  0.080
+  0.000  1.000  0.000  0.000
+  0.000  0.000  1.000  0.110
+  0.000  0.000  0.000  1.000
+At time 14.440000000
+- Translation: [0.080, 0.000, 0.110]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000 -0.000  0.000  0.080
+  0.000  1.000  0.000  0.000
+  0.000  0.000  1.000  0.110
+  0.000  0.000  0.000  1.000
+[INFO] [1797868028.615628669] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[timing_demo use_sim_time:=true]
+[INFO] [1797868029.092873898] [timing_demo]: timing_demo started with block_seconds=0.00
+[INFO] [1797868029.597236153] [timing_demo]: mean_period_s=0.1181 max_period_s=0.2011 rate_hz=8.47 ros_s=17.000
+[INFO] [1797868030.597206338] [timing_demo]: mean_period_s=0.2000 max_period_s=0.2003 rate_hz=5.00 ros_s=18.000
+[INFO] [1797868031.600695445] [timing_demo]: mean_period_s=0.2007 max_period_s=0.2034 rate_hz=4.98 ros_s=19.000
+[INFO] [1797868032.601169927] [timing_demo]: mean_period_s=0.2001 max_period_s=0.2005 rate_hz=5.00 ros_s=20.000
+Starting >>> ros2_book_sim
+Finished <<< ros2_book_sim [0.18s]
+
+Summary: 1 package finished [0.29s]
+--- Phase: x18 ---
+[/clock]
+clock:
+  sec: 5
+  nanosec: 869000000
+---
+[/scan probe]
+frame_id=lidar_link n=360 angle_min=-3.1416 angle_inc=0.01750 range_min=0.12 range_max=10.00
+front_index=180 front_angle=0.00875 front_range=0.3729
+Starting >>> ros2_book_sim
+Finished <<< ros2_book_sim [0.11s]
+
+Summary: 1 package finished [0.21s]
+--- DONE 3.6 & RESTORED lesson.sdf ---
